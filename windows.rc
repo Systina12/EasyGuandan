@@ -1,0 +1,32 @@
+#pragma code_page(65001)
+101 ICON "assets/app.ico"
+102 10 "licenses/NOTICES.txt"
+1 24 "windows.manifest"
+1 VERSIONINFO
+FILEVERSION 1,0,2,0
+PRODUCTVERSION 1,0,2,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0x0L
+FILEOS 0x40004L
+FILETYPE 1
+FILESUBTYPE 0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404B0"
+        BEGIN
+            VALUE "CompanyName", "闲庭\0"
+            VALUE "FileDescription", "闲庭掼蛋 · 电脑单机版\0"
+            VALUE "FileVersion", "1.0.2\0"
+            VALUE "InternalName", "xianting\0"
+            VALUE "OriginalFilename", "闲庭掼蛋.exe\0"
+            VALUE "ProductName", "闲庭掼蛋\0"
+            VALUE "ProductVersion", "1.0.2\0"
+            VALUE "Comments", "Guandan engine and weights: wlx7 / guandan-rl (MIT)\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END
