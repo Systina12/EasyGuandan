@@ -1,2 +1,2 @@
-# EasyGuandan
+# EasyGuandan/闲庭掼蛋
 一个给长辈做的PC端掼蛋，足够简单，点开即玩。布局紧凑，字体足够大。
